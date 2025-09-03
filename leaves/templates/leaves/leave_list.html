@@ -1,0 +1,16 @@
+{% extends 'leaves/base.html' %}
+{% block content %}
+<h2>Leave Requests</h2>
+<a href="{% url 'leave-create' %}">New Leave Request</a>
+<ul>
+    {% for leave in leaves %}
+        <li>
+            {{ leave.reason }} - {{ leave.status }} - {{ leave.employee.username }}
+            <a href="{% url 'leave-update' leave.pk %}">Edit</a>
+            <a href="{% url 'leave-delete' leave.pk %}">Delete</a>
+        </li>
+    {% empty %}
+        <li>No leave requests found.</li>
+    {% endfor %}
+</ul>
+{% endblock %}

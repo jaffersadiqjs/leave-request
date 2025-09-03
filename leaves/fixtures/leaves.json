@@ -1,0 +1,22 @@
+[
+  {
+    "model": "leaves.leaverequest",
+    "pk": 1,
+    "fields": {
+      "employee": 1,
+      "reason": "Medical leave for 2 days",
+      "status": "Pending",
+      "created_at": "2025-09-03T09:00:00Z"
+    }
+  },
+  {
+    "model": "leaves.leaverequest",
+    "pk": 2,
+    "fields": {
+      "employee": 1,
+      "reason": "Personal leave for family function",
+      "status": "Approved",
+      "created_at": "2025-09-02T14:30:00Z"
+    }
+  }
+]
